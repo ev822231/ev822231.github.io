@@ -1,4 +1,4 @@
-# Welcome to My Portfolio Hello! My name is [ev].
+# Welcome to My Portfolio Hello! My name is [EV].
 
 ## Projects
 
